@@ -25,7 +25,7 @@
 
 <!-- Bouton 1 -->
 <div align="center">
-  <a href="https://share.google/XQ2hdD7wBo9xV6Xga">
+  <a href="https://share.google/bbap7CKPQswx1RUeP">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ La plupart des outils Patreon en ligne sont lourds, obsolètes ou remplis de mod
 
 <!-- Bouton 2 -->
 <div align="center">
-  <a href="https://share.google/XQ2hdD7wBo9xV6Xga">
+  <a href="https://share.google/bbap7CKPQswx1RUeP">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -237,7 +237,7 @@ Mises à jour régulières par la communauté.
 
 <!-- Bouton 3 -->
 <div align="center">
-  <a href="https://share.google/XQ2hdD7wBo9xV6Xga">
+  <a href="https://share.google/bbap7CKPQswx1RUeP">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
